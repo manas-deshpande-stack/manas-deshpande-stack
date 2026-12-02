@@ -32,6 +32,10 @@ I'm a final-year engineering student interested in software development, problem
 
 - GitHub: https://github.com/manas-deshpande-stack
 
+## ---
+
+⭐ Currently learning Git and GitHub by building my developer portfolio.
+
 
 <!--
 **manas-deshpande-stack/manas-deshpande-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
